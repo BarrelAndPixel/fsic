@@ -91,7 +91,7 @@ export const blogPosting = (p: {
   date: Date;
   updated?: Date;
   section: string;
-  author: { name: string; role: string; kind: 'person' | 'organization'; image?: string; description?: string };
+  author: { name: string; role: string; kind: 'person' | 'organization'; image?: string; description?: string; sameAs?: string[] };
   sources: { title: string; publisher: string; url?: string }[];
   image?: string;
 }) => ({
@@ -112,6 +112,7 @@ export const blogPosting = (p: {
           jobTitle: p.author.role,
           ...(p.author.description ? { description: p.author.description } : {}),
           ...(p.author.image ? { image: new URL(p.author.image, SITE).href } : {}),
+          ...(p.author.sameAs?.length ? { sameAs: p.author.sameAs } : {}),
           worksFor: { '@id': ORG_ID },
         }
       : { '@id': ORG_ID },
