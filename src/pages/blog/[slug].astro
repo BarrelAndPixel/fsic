@@ -59,7 +59,7 @@ const authorImage = author.photo ? (await getImage({ src: author.photo.src, widt
   parents={[{ name: 'Blog', path: '/blog/' }]}
   noindex={!isPublished(post)}
   jsonLd={[
-    blogPosting({ headline: d.title, description: d.description, path, date: postDate(post), updated: d.updated, section: topic.label, author: { ...author, image: authorImage, description: author.bio }, sources: d.sources, image: shareImage?.src }),
+    blogPosting({ headline: d.title, description: d.description, path, date: postDate(post), updated: d.updated, section: topic.label, author: { ...author, image: authorImage, description: author.bio, sameAs: author.linkedin ? [author.linkedin] : undefined }, sources: d.sources, image: shareImage?.src }),
     ...(d.faqs.length > 0 ? [faqPage(d.faqs.map((f) => ({ q: f.q, answer: f.a })))] : []),
   ]}
 >
@@ -154,7 +154,12 @@ const authorImage = author.photo ? (await getImage({ src: author.photo.src, widt
             {author.photo && (
               <Image src={author.photo.src} alt="" widths={[64, 128]} sizes="4rem" class="w-16 h-20 shrink-0 object-cover object-top" />
             )}
-            <p class="mb-0">{author.bio}</p>
+            <div>
+              <p class="mb-0">{author.bio}</p>
+              {author.linkedin && (
+                <p class="mt-2 mb-0 font-sans text-caption"><a href={author.linkedin} class="link" rel="noopener">{author.name} on LinkedIn</a></p>
+              )}
+            </div>
           </div>
         </section>
 

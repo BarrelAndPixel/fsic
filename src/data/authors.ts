@@ -11,6 +11,8 @@ export type Author = {
   bio: string;
   kind: 'person' | 'organization';
   photo?: { src: ImageMetadata; alt: string };
+  /** The person's own LinkedIn profile, linked under the bio and in the structured data (sameAs). */
+  linkedin?: string;
 };
 
 export const authors: Record<string, Author> = {
@@ -23,6 +25,7 @@ export const authors: Record<string, Author> = {
     bio: 'Erik Ahlgren is Board Chair of the Florida Space Innovation Center. He worked in California’s aerospace sector before moving home to New Smyrna Beach, where he is a web developer.',
     kind: 'person',
     photo: { src: erikAhlgren, alt: 'Erik Ahlgren, smiling, in a dark suit and white open-collared shirt.' },
+    linkedin: 'https://www.linkedin.com/in/erik-allan-ahlgren/',
   },
   org: {
     name: 'Florida Space Innovation Center',
