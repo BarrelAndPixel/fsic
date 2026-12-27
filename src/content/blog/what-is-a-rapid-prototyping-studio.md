@@ -18,6 +18,10 @@ sources:
   - title: "FSIC Master Plan 2026–2031"
     publisher: "Florida Space Innovation Center"
     date: "pp. 3, 6, 10–13, 18, 20–25, 32–33"
+  - title: "Vertex Rising: Introducing Florida Tech’s New Applied Innovation Hub"
+    publisher: "Florida Tech News"
+    url: "https://news.fit.edu/academics-research/vertex-rising-introducing-florida-techs-new-applied-innovation-hub/"
+    date: "February 21, 2025"
 visual:
   phases: [2]
 image: ./images/what-is-a-rapid-prototyping-studio.png
@@ -49,7 +53,7 @@ The Master Plan does not set the length of a sprint, its themes, prizes or who m
 
 ## Where do they fit in FSIC?
 
-The studio and the sprints are two of the core functions of the **Innovation Engine**, one of FSIC’s four engines. The Master Plan calls the Innovation Engine “the region’s first civilian-facing applied innovation hub,” where students, educators, researchers, startups and industry partners collaborate. It says the engine “accelerates prototyping, applied research, and dual-use technology development.”
+The studio and the sprints are two of the core functions of the **Innovation Engine**, one of FSIC’s four engines. FSIC plans a Southeast Volusia hub for applied innovation, designed to complement existing Space Coast resources such as [Florida Tech’s Vertex Applied Innovation Hub](https://news.fit.edu/academics-research/vertex-rising-introducing-florida-techs-new-applied-innovation-hub/). The Master Plan describes collaboration among students, educators, researchers, startups and industry partners, and says the engine “accelerates prototyping, applied research, and dual-use technology development.”
 
 The Innovation Engine’s planned programs are:
 
@@ -62,7 +66,7 @@ The full list is on the [FSIC Model](/model/#innovation) page and the [Programs 
 
 ## What gap is the studio meant to fill?
 
-Among the region’s gaps, the Master Plan lists “no shared prototyping or testing facilities,” along with no civilian-facing innovation hub and limited applied research capacity. The studio is part of FSIC’s planned response.
+The studio is intended to expand access to prototyping and testing for Southeast Volusia students, entrepreneurs and employers.
 
 The plan names who would benefit from prototyping access:
 
