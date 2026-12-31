@@ -21,6 +21,21 @@ sources:
   - title: "SBIR.gov: America’s Seed Fund"
     publisher: "U.S. Small Business Administration"
     url: "https://www.sbir.gov/"
+  - title: "SBIR/STTR eligibility requirements"
+    publisher: "U.S. Small Business Administration"
+    url: "https://www.sbir.gov/faq/eligibility-requirements"
+  - title: "13 CFR § 121.702: Size and eligibility standards"
+    publisher: "U.S. Small Business Administration"
+    url: "https://www.govinfo.gov/content/pkg/CFR-2026-title13-vol1/xhtml/CFR-2026-title13-vol1-sec121-702.html"
+  - title: "Public Law 119-83, Section 10(a): Phase flexibility"
+    publisher: "U.S. Congress"
+    url: "https://www.govinfo.gov/content/pkg/PLAW-119publ83/pdf/PLAW-119publ83.pdf#page=14"
+  - title: "SBIR/STTR Phase II"
+    publisher: "NASA"
+    url: "https://www.nasa.gov/sbir_sttr/phase-ii/"
+  - title: "Program overview: Direct Phase II"
+    publisher: "National Institutes of Health"
+    url: "https://grants.nih.gov/grants/how-to-apply-application-guide/forms-i/general/g.130-program-overview.htm"
   - title: "FSIC Master Plan 2026–2031"
     publisher: "Florida Space Innovation Center"
     date: "pp. 3, 6, 10, 12, 14, 20–21, 32–34"
@@ -44,18 +59,18 @@ The funding is non-dilutive: a business receives it without giving up equity.
 
 ## What is the difference between SBIR and STTR?
 
-STTR awards go to a small business working with a research institution partner, such as a university. SBIR awards go to the small business alone. The rules on how the work is divided between the business and its partner are set out on SBIR.gov and in each solicitation.
+Awards under both programs go to a qualifying small business. STTR requires a partnership with an eligible U.S. research institution, such as a nonprofit university. SBIR does not require such a partnership, but subcontracting is permitted within program limits. The rules on how the work is divided are set out on SBIR.gov and in each solicitation.
 
 ## Who can apply?
 
-Small businesses. NASA’s program, for example, is open to small businesses with fewer than 500 employees. SBA also sets ownership and other eligibility rules, listed on [SBIR.gov](https://www.sbir.gov/). A business should confirm it meets them for the solicitation it plans to answer.
+Small businesses. Under [SBA size rules](https://www.govinfo.gov/content/pkg/CFR-2026-title13-vol1/xhtml/CFR-2026-title13-vol1-sec121-702.html), the business must have 500 or fewer employees, including affiliates, at the time of award. SBA also sets ownership and other eligibility rules, listed on [SBIR.gov](https://www.sbir.gov/). A business should confirm it meets them for the solicitation it plans to answer.
 
 ## How do the phases work?
 
 Both programs fund work in phases. NASA describes them this way:
 
 - **Phase I** establishes the technical merit and feasibility of an idea. As of November 2026, NASA’s Phase I awards are up to $225,000, over 6 months for SBIR and 13 months for STTR.
-- **Phase II** funds the development and demonstration of the technology. Only Phase I awardees may apply. As of November 2026, NASA’s Phase II awards are up to $1,275,000 over 24 months.
+- **Phase II** funds the development and demonstration of the technology. Standard NASA Phase II opportunities require a Phase I award. Some solicitations offer a Direct-to-Phase-II route for businesses that have already demonstrated feasibility without a Phase I award. Check the specific solicitation. As of November 2026, NASA’s Phase II awards are up to $1,275,000 over 24 months.
 - **Phase III** is commercialization, funded from sources other than SBIR and STTR.
 
 Other agencies set their own amounts and periods. The current figures are in each agency’s solicitation.
